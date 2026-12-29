@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Gate Rush" />
+    <meta name="theme-color" content="#0b1020" />
+    <meta name="description" content="Steer your crowd through gates, grow the army, and beat the boss." />
+    <title>Gate Rush</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="icon" href="./apple-touch-icon.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game" aria-label="Gate Rush game"></canvas>
+      <div id="hud" class="hud hidden">
+        <div class="hud-top">
+          <div class="pill" id="level-pill">Level 1</div>
+          <div class="pill count-pill" id="count-pill">1</div>
+        </div>
+        <div class="boss-bar hidden" id="boss-bar">
+          <div class="boss-bar-fill" id="boss-bar-fill"></div>
+          <span id="boss-bar-label">300</span>
+        </div>
+        <div class="hint" id="hint">Drag to steer</div>
+      </div>
+      <div id="overlay" class="overlay">
+        <div class="card">
+          <p class="eyebrow">Crowd runner</p>
+          <h1>Gate Rush</h1>
+          <p class="lede" id="overlay-lede">
+            Drag left or right. Blue gates add a few. Gold gates add a lot. Reach the boss with a bigger army than its health.
+          </p>
+          <button type="button" id="play-btn">Tap to play</button>
+          <p class="fine" id="overlay-fine">Best: Level 1</p>
+        </div>
+      </div>
+    </div>
+    <script src="./game.js"></script>
+  </body>
+</html>
