@@ -1,5 +1,6 @@
 {
   "name": "Gate Rush",
+  "description": "Strafe, grab soldiers and guns, and shoot the monsters.",
   "short_name": "Gate Rush",
   "start_url": "./",
   "display": "standalone",
