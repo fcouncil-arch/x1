@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Gate Rush" />
+    <meta name="theme-color" content="#0b1020" />
+    <meta name="description" content="Strafe, grab soldiers and better guns, and shoot the monsters coming down the lane." />
+    <title>Gate Rush</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="icon" href="./apple-touch-icon.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game" aria-label="Gate Rush game"></canvas>
+      <div id="hud" class="hud hidden">
+        <div class="hud-top">
+          <div class="pill" id="level-pill">Soldiers 1</div>
+          <div class="pill count-pill" id="count-pill">Pistol</div>
+        </div>
+        <div class="boss-bar" id="health-bar">
+          <div class="boss-bar-fill" id="health-bar-fill"></div>
+          <span id="health-bar-label">HP 100</span>
+        </div>
+        <div class="boss-bar hidden" id="boss-bar">
+          <div class="boss-bar-fill" id="boss-bar-fill"></div>
+          <span id="boss-bar-label">300</span>
+        </div>
+        <div class="hint" id="hint">Drag to move. Your squad shoots on its own.</div>
+      </div>
+      <div id="overlay" class="overlay">
+        <div class="card">
+          <p class="eyebrow">Lane shooter</p>
+          <h1>Gate Rush</h1>
+          <p class="lede" id="overlay-lede">
+            Monsters march toward you. Drag left or right to grab soldiers, power-ups, and better guns. Your squad shoots on its own.
+          </p>
+          <button type="button" id="play-btn">Tap to play</button>
+          <p class="fine" id="overlay-fine">Best: Level 1</p>
+        </div>
+      </div>
+    </div>
+    <script src="./game.js"></script>
+  </body>
+</html>
